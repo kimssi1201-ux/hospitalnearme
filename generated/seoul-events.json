@@ -3,7 +3,7 @@
   "source": "한국관광공사 TourAPI 축제 정보",
   "fetchedFrom": "https://view1.kr/api/tour-festivals",
   "month": "202501",
-  "requestedMonth": "202611",
+  "requestedMonth": "202612",
   "queryRange": {
     "start": "20250101",
     "end": "20251231",
@@ -13,19 +13,13 @@
   "refreshAttempts": [
     {
       "id": "current-month",
-      "start": "20261101",
-      "end": "20261130",
-      "count": 0
-    },
-    {
-      "id": "current-year-remainder",
-      "start": "20261130",
+      "start": "20261201",
       "end": "20261231",
       "count": 0
     },
     {
       "id": "previous-year-same-season",
-      "start": "20251130",
+      "start": "20251201",
       "end": "20251231",
       "count": 7
     },
@@ -36,7 +30,7 @@
       "count": 10
     }
   ],
-  "updatedAt": "2026-11-30T01:52:31.911Z",
+  "updatedAt": "2026-12-01T09:19:25.803Z",
   "count": 10,
   "legacyCount": 242,
   "legacyItems": [
