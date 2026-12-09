@@ -19,13 +19,13 @@
     },
     {
       "id": "current-year-remainder",
-      "start": "20261208",
+      "start": "20261209",
       "end": "20261231",
       "count": 0
     },
     {
       "id": "previous-year-same-season",
-      "start": "20251208",
+      "start": "20251209",
       "end": "20251231",
       "count": 1
     },
@@ -36,7 +36,7 @@
       "count": 4
     }
   ],
-  "updatedAt": "2026-12-08T06:42:10.326Z",
+  "updatedAt": "2026-12-09T04:38:24.290Z",
   "count": 4,
   "legacyCount": 248,
   "legacyItems": [
